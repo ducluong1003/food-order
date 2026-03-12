@@ -10,11 +10,11 @@
         if($image_name != "")
         {
             $path = "../image/food/".$image_name;
-            // Check if file exists before trying to delete
+         
             if(file_exists($path)){
                 $remove = unlink($path);
                 if($remove == false){
-                    // Image deletion failed, but continue with database deletion
+                    
                     $_SESSION['upload'] = "<div class='error'>Xóa file hình ảnh món ăn thất bại.</div>";
                 }
             }
